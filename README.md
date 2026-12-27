@@ -1,6 +1,8 @@
 # ATS Jobs MCP: Ashby, Greenhouse, Lever & SmartRecruiters
 
 [![GeminiGeorge22/ats-jobs-mcp MCP server](https://glama.ai/mcp/servers/GeminiGeorge22/ats-jobs-mcp/badges/score.svg)](https://glama.ai/mcp/servers/GeminiGeorge22/ats-jobs-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-ats-jobs-mcp-6e39ecd7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-ats-jobs-mcp-6e39ecd7)
+
 
 **New job postings since any date** from the four big applicant tracking systems (Ashby, Greenhouse, Lever, SmartRecruiters), as MCP tools for Claude, Cursor or any MCP client. Give it company board names and a window (24h, 7d, 30d, or a date) and get back only the postings that are new.
 

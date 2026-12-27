@@ -2,6 +2,8 @@
 
 <!-- mcp-name: io.github.GeminiGeorge22/ats-jobs-mcp -->
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-ats-jobs-mcp-6e39ecd7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-ats-jobs-mcp-6e39ecd7)
+
 Python version of the [ats-jobs-mcp](https://github.com/GeminiGeorge22/ats-jobs-mcp) stdio MCP server, built on the official [`mcp`](https://pypi.org/project/mcp/) Python SDK. Same tools, same `APIFY_TOKEN` env var, same hosted endpoint as the Node.js server.
 
 Stdio MCP server for new job postings from Ashby, Greenhouse, Lever and SmartRecruiters via Apify's hosted MCP gateway
